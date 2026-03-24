@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Redirecting to Portfolio...</title>
+
+    <script>
+        // --- ⚙️ ここにNotionの公開URLを貼り付けてください ---
+        const YOUR_NOTION_URL = "https://deadpan-museum-5a1.notion.site/Kazuki-Hori-1b5607b678418043bf02c93a0329c588?source=copy_link";
+        // --------------------------------------------------
+
+        // 1. 即座にリダイレクトを実行
+        window.location.replace(YOUR_NOTION_URL);
+
+        // 2. ページ読み込み完了後にフォールバック処理（自動で飛ばない場合用）
+        window.onload = function () {
+            document.getElementById("fallback-link").href = YOUR_NOTION_URL;
+        };
+    </script>
+</head>
+
+<body>
+    <p>ページを移動しています。自動で切り替わらない場合は
+        <a id="fallback-link" href="#">こちら</a> をクリックしてください。
+    </p>
+</body>
+
+</html>
